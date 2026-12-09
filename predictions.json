@@ -1,9 +1,25 @@
 {
-  "scan_time": "2026-12-08T16:50:39.214521-05:00",
-  "session": "afterhours",
-  "session_name": "الجلسة المسائية",
+  "scan_time": "2026-12-08T23:43:15.338883-05:00",
+  "session": "closed",
+  "session_name": "السوق مغلق",
   "total_analyzed": 500,
   "predictions": [
+    {
+      "symbol": "IVDA",
+      "price": 0.19,
+      "explosion_probability": 70,
+      "volume_ratio": 5.82,
+      "z_score": 4.05,
+      "rsi": 44.0,
+      "cmf": 0.0615,
+      "bollinger_squeeze": false,
+      "obv_above_sma": true,
+      "change_1d": 1.51,
+      "change_5d": -9.52,
+      "atr_ratio": 0.1115,
+      "macd_diff": 0.0032,
+      "ml_prob": 0.406537
+    },
     {
       "symbol": "LWLG",
       "price": 3.07,
@@ -18,7 +34,7 @@
       "change_5d": -10.5,
       "atr_ratio": 0.119,
       "macd_diff": 0.067,
-      "ml_prob": 0.590988
+      "ml_prob": 0.590987
     },
     {
       "symbol": "RPID",
@@ -32,63 +48,48 @@
       "obv_above_sma": true,
       "change_1d": 0.87,
       "change_5d": 0.27,
-      "atr_ratio": 0.0398,
+      "atr_ratio": 0.0397,
       "macd_diff": 0.0099,
-      "ml_prob": 0.281985
+      "ml_prob": 0.28198
     },
     {
       "symbol": "JLHL",
       "price": 9.23,
       "explosion_probability": 60,
-      "volume_ratio": 2.17,
+      "volume_ratio": 2.19,
       "z_score": 0.31,
       "rsi": 70.9,
-      "cmf": 0.6256,
+      "cmf": 0.6251,
       "bollinger_squeeze": false,
       "obv_above_sma": true,
       "change_1d": -1.96,
       "change_5d": 67.3,
       "atr_ratio": 0.1313,
       "macd_diff": 0.4345,
-      "ml_prob": 0.3727
+      "ml_prob": 0.37436
     },
     {
       "symbol": "ADTN",
       "price": 5.63,
       "explosion_probability": 59,
-      "volume_ratio": 1.75,
-      "z_score": 1.26,
+      "volume_ratio": 1.76,
+      "z_score": 1.28,
       "rsi": 56.2,
-      "cmf": 0.0797,
+      "cmf": 0.0787,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 1.62,
       "change_5d": 9.53,
-      "atr_ratio": 0.0792,
+      "atr_ratio": 0.0791,
       "macd_diff": 0.2112,
-      "ml_prob": 0.254034
-    },
-    {
-      "symbol": "CXMSF",
-      "price": 1.03,
-      "explosion_probability": 59,
-      "volume_ratio": 4.03,
-      "z_score": 1.54,
-      "rsi": 54.9,
-      "cmf": 0.0,
-      "bollinger_squeeze": false,
-      "obv_above_sma": false,
-      "change_1d": -0.58,
-      "change_5d": 8.42,
-      "atr_ratio": 0.0131,
-      "macd_diff": 0.0035
+      "ml_prob": 0.25413
     },
     {
       "symbol": "FRMI",
       "price": 2.17,
       "explosion_probability": 58,
-      "volume_ratio": 0.39,
-      "z_score": -0.92,
+      "volume_ratio": 0.4,
+      "z_score": -0.91,
       "rsi": 45.5,
       "cmf": -0.0058,
       "bollinger_squeeze": true,
@@ -97,7 +98,7 @@
       "change_5d": -13.89,
       "atr_ratio": 0.1577,
       "macd_diff": 0.0682,
-      "ml_prob": 0.620726
+      "ml_prob": 0.620728
     },
     {
       "symbol": "RPAY",
@@ -119,65 +120,49 @@
       "symbol": "ABTC",
       "price": 4.94,
       "explosion_probability": 58,
-      "volume_ratio": 0.64,
-      "z_score": -0.36,
+      "volume_ratio": 0.65,
+      "z_score": -0.35,
       "rsi": 47.3,
-      "cmf": -0.0353,
+      "cmf": -0.0355,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 0.41,
       "change_5d": -16.69,
       "atr_ratio": 0.1415,
       "macd_diff": 0.2172,
-      "ml_prob": 0.612434
+      "ml_prob": 0.613268
     },
     {
       "symbol": "AGLT",
       "price": 8.85,
       "explosion_probability": 57,
       "volume_ratio": 0.75,
-      "z_score": -0.68,
+      "z_score": -0.67,
       "rsi": 53.6,
-      "cmf": 0.0276,
+      "cmf": 0.0274,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": -0.23,
       "change_5d": 4.98,
       "atr_ratio": 0.1301,
       "macd_diff": 0.3801,
-      "ml_prob": 0.564693
+      "ml_prob": 0.564685
     },
     {
       "symbol": "BV",
       "price": 9.97,
       "explosion_probability": 57,
-      "volume_ratio": 0.63,
-      "z_score": -0.7,
+      "volume_ratio": 0.69,
+      "z_score": -0.6,
       "rsi": 52.7,
-      "cmf": -0.0538,
+      "cmf": -0.0522,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 0.2,
       "change_5d": 6.06,
       "atr_ratio": 0.0551,
       "macd_diff": 0.1798,
-      "ml_prob": 0.564874
-    },
-    {
-      "symbol": "NUVB",
-      "price": 5.23,
-      "explosion_probability": 56,
-      "volume_ratio": 1.7,
-      "z_score": 1.8,
-      "rsi": 63.9,
-      "cmf": 0.1008,
-      "bollinger_squeeze": false,
-      "obv_above_sma": true,
-      "change_1d": -0.19,
-      "change_5d": 6.09,
-      "atr_ratio": 0.0567,
-      "macd_diff": 0.1769,
-      "ml_prob": 0.235082
+      "ml_prob": 0.566299
     },
     {
       "symbol": "MFA",
@@ -193,14 +178,14 @@
       "change_5d": 0.49,
       "atr_ratio": 0.0356,
       "macd_diff": 0.0569,
-      "ml_prob": 0.360096
+      "ml_prob": 0.360097
     },
     {
       "symbol": "WTI",
       "price": 2.93,
       "explosion_probability": 56,
       "volume_ratio": 0.8,
-      "z_score": -0.61,
+      "z_score": -0.6,
       "rsi": 40.7,
       "cmf": -0.022,
       "bollinger_squeeze": true,
@@ -209,7 +194,23 @@
       "change_5d": -4.25,
       "atr_ratio": 0.0566,
       "macd_diff": 0.022,
-      "ml_prob": 0.533622
+      "ml_prob": 0.533621
+    },
+    {
+      "symbol": "NUVB",
+      "price": 5.23,
+      "explosion_probability": 55,
+      "volume_ratio": 1.7,
+      "z_score": 1.8,
+      "rsi": 63.9,
+      "cmf": 0.0961,
+      "bollinger_squeeze": false,
+      "obv_above_sma": true,
+      "change_1d": -0.19,
+      "change_5d": 6.09,
+      "atr_ratio": 0.0568,
+      "macd_diff": 0.1769,
+      "ml_prob": 0.234868
     },
     {
       "symbol": "INO",
@@ -218,14 +219,14 @@
       "volume_ratio": 0.46,
       "z_score": -1.22,
       "rsi": 50.9,
-      "cmf": 0.1668,
+      "cmf": 0.1654,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 0.66,
       "change_5d": 0.66,
-      "atr_ratio": 0.1135,
+      "atr_ratio": 0.1132,
       "macd_diff": -0.0389,
-      "ml_prob": 0.173205
+      "ml_prob": 0.171797
     },
     {
       "symbol": "UWMC",
@@ -241,7 +242,7 @@
       "change_5d": -13.11,
       "atr_ratio": 0.1033,
       "macd_diff": -0.0098,
-      "ml_prob": 0.13937
+      "ml_prob": 0.139369
     },
     {
       "symbol": "NXH",
@@ -250,30 +251,30 @@
       "volume_ratio": 0.77,
       "z_score": -0.68,
       "rsi": 41.9,
-      "cmf": -0.084,
+      "cmf": -0.0854,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 1.59,
       "change_5d": -3.03,
-      "atr_ratio": 0.1025,
+      "atr_ratio": 0.1023,
       "macd_diff": 0.0436,
-      "ml_prob": 0.458251
+      "ml_prob": 0.458433
     },
     {
       "symbol": "BIAF",
       "price": 1.92,
       "explosion_probability": 53,
-      "volume_ratio": 0.64,
+      "volume_ratio": 0.65,
       "z_score": -0.1,
       "rsi": 43.0,
-      "cmf": 0.2798,
+      "cmf": 0.279,
       "bollinger_squeeze": false,
       "obv_above_sma": true,
       "change_1d": 1.05,
       "change_5d": -11.11,
-      "atr_ratio": 0.2693,
+      "atr_ratio": 0.2697,
       "macd_diff": 0.1363,
-      "ml_prob": 0.555278
+      "ml_prob": 0.555366
     },
     {
       "symbol": "COTY",
@@ -298,21 +299,21 @@
       "volume_ratio": 2.24,
       "z_score": 2.66,
       "rsi": 37.3,
-      "cmf": -0.1781,
+      "cmf": -0.1791,
       "bollinger_squeeze": false,
       "obv_above_sma": true,
       "change_1d": 0.39,
-      "change_5d": -14.56,
+      "change_5d": -14.57,
       "atr_ratio": 0.1168,
       "macd_diff": -0.0067,
-      "ml_prob": 0.332016
+      "ml_prob": 0.331984
     },
     {
       "symbol": "NAUT",
       "price": 2.41,
       "explosion_probability": 52,
       "volume_ratio": 0.81,
-      "z_score": -0.52,
+      "z_score": -0.51,
       "rsi": 53.8,
       "cmf": -0.0423,
       "bollinger_squeeze": true,
@@ -321,7 +322,7 @@
       "change_5d": 0.84,
       "atr_ratio": 0.1111,
       "macd_diff": 0.021,
-      "ml_prob": 0.37538
+      "ml_prob": 0.372046
     },
     {
       "symbol": "AREC",
@@ -330,46 +331,30 @@
       "volume_ratio": 0.71,
       "z_score": -0.38,
       "rsi": 57.6,
-      "cmf": 0.2423,
+      "cmf": 0.2424,
       "bollinger_squeeze": false,
       "obv_above_sma": true,
       "change_1d": 1.4,
       "change_5d": -3.97,
       "atr_ratio": 0.1375,
       "macd_diff": 0.0787,
-      "ml_prob": 0.657665
+      "ml_prob": 0.657499
     },
     {
       "symbol": "NAT",
       "price": 7.28,
       "explosion_probability": 51,
-      "volume_ratio": 1.16,
-      "z_score": 0.44,
+      "volume_ratio": 1.22,
+      "z_score": 0.61,
       "rsi": 61.2,
-      "cmf": 0.1326,
+      "cmf": 0.1327,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 1.96,
       "change_5d": 6.28,
       "atr_ratio": 0.0399,
       "macd_diff": 0.1329,
-      "ml_prob": 0.179757
-    },
-    {
-      "symbol": "IVDA",
-      "price": 0.19,
-      "explosion_probability": 51,
-      "volume_ratio": 5.82,
-      "z_score": 4.05,
-      "rsi": 43.2,
-      "cmf": -0.0859,
-      "bollinger_squeeze": false,
-      "obv_above_sma": false,
-      "change_1d": 1.51,
-      "change_5d": -10.52,
-      "atr_ratio": 0.1153,
-      "macd_diff": 0.003,
-      "ml_prob": 0.141223
+      "ml_prob": 0.179576
     },
     {
       "symbol": "STIM",
@@ -401,7 +386,7 @@
       "change_5d": -3.77,
       "atr_ratio": 0.052,
       "macd_diff": 0.0752,
-      "ml_prob": 0.286202
+      "ml_prob": 0.286203
     },
     {
       "symbol": "UNIT",
@@ -410,14 +395,14 @@
       "volume_ratio": 0.54,
       "z_score": -1.08,
       "rsi": 39.7,
-      "cmf": -0.0202,
+      "cmf": -0.0191,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 1.79,
       "change_5d": -4.55,
-      "atr_ratio": 0.0966,
+      "atr_ratio": 0.0969,
       "macd_diff": 0.099,
-      "ml_prob": 0.671343
+      "ml_prob": 0.671507
     },
     {
       "symbol": "BRSP",
@@ -426,30 +411,46 @@
       "volume_ratio": 1.01,
       "z_score": 0.02,
       "rsi": 46.6,
-      "cmf": 0.0668,
+      "cmf": 0.0669,
       "bollinger_squeeze": true,
       "obv_above_sma": false,
       "change_1d": 2.48,
       "change_5d": 3.12,
       "atr_ratio": 0.0453,
       "macd_diff": 0.02,
-      "ml_prob": 0.506907
+      "ml_prob": 0.506904
     },
     {
       "symbol": "ORGO",
       "price": 0.83,
       "explosion_probability": 50,
-      "volume_ratio": 2.21,
-      "z_score": 2.53,
-      "rsi": 44.8,
-      "cmf": 0.1132,
+      "volume_ratio": 2.22,
+      "z_score": 2.54,
+      "rsi": 44.9,
+      "cmf": 0.1048,
       "bollinger_squeeze": false,
       "obv_above_sma": true,
       "change_1d": 3.24,
-      "change_5d": -2.71,
-      "atr_ratio": 0.0982,
-      "macd_diff": 0.015,
-      "ml_prob": 0.601862
+      "change_5d": -2.7,
+      "atr_ratio": 0.0985,
+      "macd_diff": 0.0151,
+      "ml_prob": 0.60152
+    },
+    {
+      "symbol": "NPCE",
+      "price": 8.79,
+      "explosion_probability": 50,
+      "volume_ratio": 2.66,
+      "z_score": 0.88,
+      "rsi": 37.0,
+      "cmf": 0.5353,
+      "bollinger_squeeze": false,
+      "obv_above_sma": true,
+      "change_1d": 1.62,
+      "change_5d": -5.28,
+      "atr_ratio": 0.0823,
+      "macd_diff": 0.1469,
+      "ml_prob": 0.203888
     },
     {
       "symbol": "TBLA",
@@ -468,20 +469,20 @@
       "ml_prob": 0.639443
     },
     {
-      "symbol": "NPCE",
-      "price": 8.79,
-      "explosion_probability": 50,
-      "volume_ratio": 2.36,
-      "z_score": 0.72,
-      "rsi": 37.0,
-      "cmf": 0.5295,
-      "bollinger_squeeze": false,
-      "obv_above_sma": true,
-      "change_1d": 1.62,
-      "change_5d": -5.28,
-      "atr_ratio": 0.0823,
-      "macd_diff": 0.1469,
-      "ml_prob": 0.203666
+      "symbol": "VISN",
+      "price": 4.02,
+      "explosion_probability": 49,
+      "volume_ratio": 0.5,
+      "z_score": -1.5,
+      "rsi": 44.9,
+      "cmf": 0.0066,
+      "bollinger_squeeze": true,
+      "obv_above_sma": false,
+      "change_1d": -0.5,
+      "change_5d": -5.41,
+      "atr_ratio": 0.0499,
+      "macd_diff": 0.022,
+      "ml_prob": 0.603072
     }
   ],
   "model_trained": true
