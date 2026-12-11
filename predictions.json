@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-10T22:09:12.917743-05:00",
-  "session": "closed",
-  "session_name": "السوق مغلق",
+  "scan_time": "2026-12-11T05:08:14.086053-05:00",
+  "session": "premarket",
+  "session_name": "ما قبل التداول",
   "total_analyzed": 499,
   "predictions": [
     {
@@ -83,6 +83,22 @@
       "atr_ratio": 0.1986,
       "macd_diff": 0.0402,
       "ml_prob": 0.423342
+    },
+    {
+      "symbol": "FNMAS",
+      "price": 6.56,
+      "explosion_probability": 60,
+      "volume_ratio": 1.56,
+      "z_score": 0.48,
+      "rsi": 37.7,
+      "cmf": 0.2404,
+      "bollinger_squeeze": false,
+      "obv_above_sma": true,
+      "change_1d": 0.61,
+      "change_5d": -4.65,
+      "atr_ratio": 0.059,
+      "macd_diff": -0.0051,
+      "ml_prob": 0.715726
     },
     {
       "symbol": "AGNC",
@@ -309,22 +325,6 @@
       "ml_prob": 0.116211
     },
     {
-      "symbol": "FNMAS",
-      "price": 6.56,
-      "explosion_probability": 47,
-      "volume_ratio": 0.12,
-      "z_score": -0.69,
-      "rsi": 37.4,
-      "cmf": 0.2411,
-      "bollinger_squeeze": false,
-      "obv_above_sma": true,
-      "change_1d": 0.61,
-      "change_5d": -4.8,
-      "atr_ratio": 0.0586,
-      "macd_diff": -0.0058,
-      "ml_prob": 0.704701
-    },
-    {
       "symbol": "ASPN",
       "price": 4.51,
       "explosion_probability": 46,
@@ -339,6 +339,22 @@
       "atr_ratio": 0.088,
       "macd_diff": -0.0393,
       "ml_prob": 0.599554
+    },
+    {
+      "symbol": "METOF",
+      "price": 0.16,
+      "explosion_probability": 46,
+      "volume_ratio": 1.63,
+      "z_score": 0.74,
+      "rsi": 52.8,
+      "cmf": 0.4126,
+      "bollinger_squeeze": false,
+      "obv_above_sma": true,
+      "change_1d": 2.92,
+      "change_5d": -1.25,
+      "atr_ratio": 0.0717,
+      "macd_diff": 0.0002,
+      "ml_prob": 0.513799
     },
     {
       "symbol": "CLB",
@@ -419,22 +435,6 @@
       "atr_ratio": 0.3432,
       "macd_diff": 0.0455,
       "ml_prob": 0.209459
-    },
-    {
-      "symbol": "BSXGF",
-      "price": 0.43,
-      "explosion_probability": 45,
-      "volume_ratio": 0.04,
-      "z_score": -1.2,
-      "rsi": 41.6,
-      "cmf": -0.0549,
-      "bollinger_squeeze": true,
-      "obv_above_sma": false,
-      "change_1d": -2.87,
-      "change_5d": -6.25,
-      "atr_ratio": 0.1075,
-      "macd_diff": 0.0118,
-      "ml_prob": 0.453399
     },
     {
       "symbol": "ABUS",
