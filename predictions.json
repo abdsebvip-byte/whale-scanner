@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-12T05:30:09.278414-05:00",
-  "session": "premarket",
-  "session_name": "ما قبل التداول",
+  "scan_time": "2026-12-12T09:40:09.502548-05:00",
+  "session": "regular",
+  "session_name": "الجلسة الرسمية",
   "total_analyzed": 500,
   "predictions": [
     {
