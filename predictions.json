@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-16T04:10:48.373380-05:00",
+  "scan_time": "2026-12-16T06:40:49.192200-05:00",
   "session": "premarket",
   "session_name": "ما قبل التداول",
   "total_analyzed": 500,
@@ -182,7 +182,7 @@
     },
     {
       "symbol": "BEVFF",
-      "price": 2.28,
+      "price": 2.29,
       "explosion_probability": 47,
       "volume_ratio": 0.25,
       "z_score": -0.31,
@@ -190,7 +190,7 @@
       "cmf": 0.3585,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
-      "change_1d": 0.24,
+      "change_1d": 0.37,
       "change_5d": -3.8,
       "atr_ratio": 0.0238,
       "macd_diff": -0.0059,
