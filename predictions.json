@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-25T12:09:18.046235-05:00",
-  "session": "regular",
-  "session_name": "الجلسة الرسمية",
+  "scan_time": "2026-12-25T18:53:42.312772-05:00",
+  "session": "afterhours",
+  "session_name": "الجلسة المسائية",
   "total_analyzed": 500,
   "predictions": [
     {
