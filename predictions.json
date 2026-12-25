@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-25T00:45:23.347954-05:00",
-  "session": "closed",
-  "session_name": "السوق مغلق",
+  "scan_time": "2026-12-25T12:09:18.046235-05:00",
+  "session": "regular",
+  "session_name": "الجلسة الرسمية",
   "total_analyzed": 500,
   "predictions": [
     {
@@ -24,17 +24,17 @@
       "symbol": "AKTAF",
       "price": 2.47,
       "explosion_probability": 78,
-      "volume_ratio": 3.88,
-      "z_score": 2.44,
-      "rsi": 52.1,
-      "cmf": 0.2503,
+      "volume_ratio": 16.46,
+      "z_score": 4.24,
+      "rsi": 54.5,
+      "cmf": 1.3042,
       "bollinger_squeeze": true,
       "obv_above_sma": true,
       "change_1d": 1.23,
-      "change_5d": -0.41,
-      "atr_ratio": 0.0379,
-      "macd_diff": 0.0133,
-      "ml_prob": 0.162959
+      "change_5d": 0.82,
+      "atr_ratio": 0.038,
+      "macd_diff": 0.0135,
+      "ml_prob": 0.149003
     },
     {
       "symbol": "SHMD",
