@@ -1,7 +1,7 @@
 {
-  "scan_time": "2027-01-01T01:34:27.306619-05:00",
-  "session": "closed",
-  "session_name": "السوق مغلق",
+  "scan_time": "2027-01-01T13:00:47.508997-05:00",
+  "session": "regular",
+  "session_name": "الجلسة الرسمية",
   "total_analyzed": 500,
   "predictions": [
     {
